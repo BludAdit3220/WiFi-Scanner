@@ -2,7 +2,7 @@
 <resources>
 
     <string name="app_name">WIFIScanner</string>
-    <string name="website_url"><a href="">Project Website</a></string>
+    <string name="website_url"><a href="https://github.com/BludAdit3220/WiFi-Scanner">Project Website</a></string>
     <string name="permission_url"><a href="https://developer.android.com/guide/topics/connectivity/wifi-scan#wifi-scan-permissions">Information about the required permissions</a></string>
 
 </resources>
