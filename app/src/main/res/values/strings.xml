@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
 
-    <string name="app_name">WLANScanner</string>
+    <string name="app_name">WIFIScanner</string>
     <string name="website_url"><a href="">Project Website</a></string>
     <string name="permission_url"><a href="https://developer.android.com/guide/topics/connectivity/wifi-scan#wifi-scan-permissions">Information about the required permissions</a></string>
 
